@@ -1,0 +1,128 @@
+:root {
+    --primary-color: rgb(25, 24, 59);
+    --secondary-color: rgb(112, 137, 147);
+    --background-color: rgb(161, 194, 189);
+    --text-color: rgb(231, 242, 239);
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: 'Saira', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#cabecalho {
+    background-color: var(--primary-color);
+    width: 80%;
+    height: 150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    & img {
+        height: 120px;
+        border: 1px solid black;
+        border-radius: 100%;
+        margin: 0 30px;
+    }
+    & input {
+        height: 30px;
+        width: 40%;
+        border-radius: 15px;
+        padding: 0 10px;
+        margin: 0 60px;
+    }
+    & input::placeholder {
+        font-family: 'Saira', sans-serif;
+        text-align: center;
+    }
+}
+
+#corpo {
+    width: 80%;
+    height: auto;
+    padding-bottom: 20px;
+    margin: 0 auto;
+    background-color: var(--secondary-color);
+}
+
+#topoCorpo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    & img {
+        height: 250px;
+        margin: 0 30px;
+    }
+    & #infosCorpo {
+        width: 60%;
+        & h1 {
+            font-size: 40px;
+            margin: 0;
+        }
+        & p {
+            font-size: 20px;
+            line-height: 1.5;
+        }
+        & button {
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            border: none;
+            border-radius: 15px;
+            padding: 10px 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        & button:hover {
+            background-color: var(--text-color);
+            color: var(--primary-color);
+        }
+    }
+}
+
+#icons {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    & .icon {
+        margin: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        & img {
+            height: 80px;
+            border: 1px solid black;
+            border-radius: 100%;
+            padding: 5px;
+            background-color: var(--background-color);
+            cursor: pointer;
+        }
+        & h2 {
+            margin-top: 28px; /* aumentada ainda mais a distância da imagem */
+            margin-bottom: -8px; /* p e h2 ainda mais próximos */
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--primary-color);
+            cursor: pointer;
+            text-align: center;
+        }
+        & img:hover, & h2:hover {
+            transform: scale(1.1);
+        }
+    }
+}
+
+#rodape {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
+
