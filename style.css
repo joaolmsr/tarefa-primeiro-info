@@ -21,23 +21,26 @@ body {
     display: flex;
     align-items: center;
     gap: 20px;
-    & img {
-        height: 120px;
-        border: 1px solid black;
-        border-radius: 100%;
-        margin: 0 30px;
-    }
-    & input {
-        height: 30px;
-        width: 40%;
-        border-radius: 15px;
-        padding: 0 10px;
-        margin: 0 60px;
-    }
-    & input::placeholder {
-        font-family: 'Saira', sans-serif;
-        text-align: center;
-    }
+}
+
+#cabecalho img {
+    height: 120px;
+    border: 1px solid black;
+    border-radius: 100%;
+    margin: 0 30px;
+}
+
+#cabecalho input {
+    height: 30px;
+    width: 40%;
+    border-radius: 15px;
+    padding: 0 10px;
+    margin: 0 60px;
+}
+
+#cabecalho input::placeholder {
+    font-family: 'Saira', sans-serif;
+    text-align: center;
 }
 
 #corpo {
@@ -53,66 +56,77 @@ body {
     align-items: center;
     gap: 20px;
     padding: 20px;
-    & img {
-        height: 250px;
-        margin: 0 30px;
-    }
-    & #infosCorpo {
-        width: 60%;
-        & h1 {
-            font-size: 40px;
-            margin: 0;
-        }
-        & p {
-            font-size: 20px;
-            line-height: 1.5;
-        }
-        & button {
-            background-color: var(--primary-color);
-            color: var(--text-color);
-            border: none;
-            border-radius: 15px;
-            padding: 10px 20px;
-            font-size: 20px;
-            cursor: pointer;
-        }
-        & button:hover {
-            background-color: var(--text-color);
-            color: var(--primary-color);
-        }
-    }
+}
+
+#topoCorpo img {
+    height: 250px;
+    margin: 0 30px;
+}
+
+#topoCorpo #infosCorpo {
+    width: 60%;
+}
+
+#infosCorpo h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+#infosCorpo p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+#infosCorpo button {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#infosCorpo button:hover {
+    background-color: var(--text-color);
+    color: var(--primary-color);
 }
 
 #icons {
     display: flex;
     justify-content: space-around;
     padding: 20px 0;
-    & .icon {
-        margin: 30px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        & img {
-            height: 80px;
-            border: 1px solid black;
-            border-radius: 100%;
-            padding: 5px;
-            background-color: var(--background-color);
-            cursor: pointer;
-        }
-        & h2 {
-            margin-top: 28px; /* aumentada ainda mais a distância da imagem */
-            margin-bottom: -8px; /* p e h2 ainda mais próximos */
-            font-size: 20px;
-            font-weight: bold;
-            color: var(--primary-color);
-            cursor: pointer;
-            text-align: center;
-        }
-        & img:hover, & h2:hover {
-            transform: scale(1.1);
-        }
-    }
+    flex-wrap: wrap;
+}
+
+#icons .icon {
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icon img {
+    height: 80px;
+    border: 1px solid black;
+    border-radius: 100%;
+    padding: 5px;
+    background-color: var(--background-color);
+    cursor: pointer;
+}
+
+.icon h2 {
+    margin-top: 28px;
+    margin-bottom: -8px;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--primary-color);
+    cursor: pointer;
+    text-align: center;
+}
+
+.icon img:hover, .icon h2:hover {
+    transform: scale(1.1);
 }
 
 #rodape {
@@ -126,3 +140,52 @@ body {
     font-size: 14px;
 }
 
+@media (max-width: 768px) {
+    #cabecalho, #corpo {
+        width: 95%;
+    }
+
+    #cabecalho {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    #cabecalho input {
+        width: 80%;
+        margin: 10px 0;
+    }
+
+    #topoCorpo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #topoCorpo img {
+        height: 200px;
+        margin: 0 0 20px 0;
+    }
+
+    #topoCorpo #infosCorpo {
+        width: 100%;
+    }
+
+    #icons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #infosCorpo h1 {
+        font-size: 32px;
+    }
+
+    #infosCorpo p {
+        font-size: 18px;
+    }
+
+    #icons .icon {
+        margin: 15px 0;
+    }
+}
